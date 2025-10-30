@@ -1,0 +1,13 @@
+apiVersion: v2
+name: nginx
+description: A Helm chart for deploying Nginx on GKE
+type: application
+version: 1.0.0
+appVersion: "1.25.3"
+keywords:
+  - nginx
+  - web-server
+  - gke
+maintainers:
+  - name: DevOps Team
+    email: devops@example.com
